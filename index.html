@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Raj Saketh Adithya Rao — Full-Stack Web Developer & AI/LLM Engineer specializing in MERN Stack, Django, Python, and AWS."
+  />
+  <meta name="author" content="Raj Saketh Adithya Rao" />
+  <title>Raj Saketh Adithya Rao | Web Developer &amp; AI Engineer</title>
+
+  <!-- Inline SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230ea5e9'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='28' font-weight='700' fill='%23ffffff'%3ERS%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Modular Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <!-- Skip to content for accessibility -->
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Raj Saketh Adithya Rao Home">
+        <span class="brand-mark">&lt;RS /&gt;</span>
+        <span class="brand-name">Saketh Adithya</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#achievements" class="nav-link">Achievements</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Switch light/dark theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HOME / HERO SECTION ==================== -->
+    <section class="hero section" id="home">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Full-Stack &amp; AI Engineering Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I&rsquo;m <span class="gradient-text">Raj Saketh Adithya Rao</span>.<br />
+            I build intelligent, reliable web applications.
+          </h1>
+
+          <p class="hero-description">
+            Computer Science graduate crafting scalable full-stack web experiences with
+            <strong>MERN Stack</strong>, <strong>Django</strong>, and <strong>AWS</strong>,
+            combined with <strong>LLMs</strong>, <strong>NLP</strong>, and a strong focus on
+            <strong>AI Quality Engineering</strong>.
+          </p>
+
+          <!-- Summary of Core Skills on Home Page -->
+          <div class="hero-skills-summary" aria-label="Core skills summary">
+            <span class="skill-pill">ReactJS &amp; Node.js</span>
+            <span class="skill-pill">Python &amp; Django</span>
+            <span class="skill-pill">LLMs &amp; LangChain</span>
+            <span class="skill-pill">MongoDB &amp; MySQL</span>
+            <span class="skill-pill">AWS Cloud</span>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            <a
+              href="https://github.com/SakethAdithya"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost"
+              aria-label="GitHub Profile"
+            >
+              GitHub
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-value">500+</span>
+              <span class="metric-label">DSA Problems Solved</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">100+</span>
+              <span class="metric-label">Workshop Participants Led</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">2026</span>
+              <span class="metric-label">B.E. CSE Graduate</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="photo-frame">
+            <img
+              src="assets/images/profile.jpg"
+              onerror="this.onerror=null;this.src='assets/images/profile-avatar.svg';"
+              alt="Portrait of Raj Saketh Adithya Rao"
+              class="profile-photo"
+              width="360"
+              height="360"
+            />
+            <div class="floating-badge badge-top">
+              <span class="badge-icon" aria-hidden="true">&#9889;</span>
+              <div>
+                <strong>Full-Stack Dev</strong>
+                <span>MERN &amp; Django</span>
+              </div>
+            </div>
+            <div class="floating-badge badge-bottom">
+              <span class="badge-icon" aria-hidden="true">&#129302;</span>
+              <div>
+                <strong>AI &amp; LLMs</strong>
+                <span>NLP &amp; Quality Eng.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ME SECTION ==================== -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Background, Education &amp; Experience</h2>
+          <p class="section-subtitle">
+            Combining solid computer science fundamentals with hands-on full-stack development and AI quality engineering.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Detailed Background -->
+          <article class="card about-bio reveal">
+            <h3>Who I Am</h3>
+            <p>
+              I am <strong>Raj Saketh Adithya Rao</strong>, a Computer Science and Engineering graduate from
+              <strong>Vasavi College of Engineering, Hyderabad</strong>. My work bridges modern full-stack web
+              development with applied Artificial Intelligence.
+            </p>
+            <p>
+              I specialize in building end-to-end applications using the <strong>MERN Stack</strong> and
+              <strong>Django</strong>, while integrating <strong>LLMs, LangChain, and NLP pipelines</strong>
+              (tokenization, named entity recognition, and semantic cosine similarity). I am particularly
+              passionate about <strong>AI Quality Engineering</strong>—evaluating AI-generated outputs, ensuring
+              software reliability, and shipping dependable AI-driven products.
+            </p>
+
+            <div class="coursework-block">
+              <h4>Core Academic Coursework</h4>
+              <div class="tag-group">
+                <span class="tag">Data Structures &amp; Algorithms</span>
+                <span class="tag">DBMS</span>
+                <span class="tag">Operating Systems</span>
+                <span class="tag">OOPS</span>
+                <span class="tag">Generative AI</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Education & Experience Timeline -->
+          <div class="timeline-column reveal">
+            <div class="card timeline-card">
+              <h3>Education</h3>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <div class="timeline-meta">2022 &ndash; 2026</div>
+                  <h4>B.E. in Computer Science and Engineering</h4>
+                  <p class="timeline-org">Vasavi College of Engineering, Hyderabad</p>
+                  <p class="timeline-desc">
+                    Focused on software engineering, algorithms, database systems, cloud computing, and generative AI.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="card timeline-card">
+              <h3>Leadership &amp; Experience</h3>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <div class="timeline-meta">Position of Responsibility</div>
+                  <h4>Web Development Coordinator</h4>
+                  <p class="timeline-org">Google Developer Student Clubs (GDSC), VCE</p>
+                  <p class="timeline-desc">
+                    Led hands-on coding workshops for <strong>100+ participants</strong> and organized campus-wide
+                    web development competitions.
+                  </p>
+                </div>
+
+                <div class="timeline-item">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <div class="timeline-meta">Position of Responsibility</div>
+                  <h4>Event Management Team</h4>
+                  <p class="timeline-org">Swayam ED-Cell, VCE</p>
+                  <p class="timeline-desc">
+                    Coordinated flagship entrepreneurship and innovation events including
+                    <em>Future 4.0 Health Conclave</em> by Young India and <em>Shark Tank VCE</em>.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Technical Arsenal</span>
+          <h2 class="section-title">Skills &amp; Technologies</h2>
+          <p class="section-subtitle">
+            Tools, languages, and frameworks I use to design, build, evaluate, and deploy software.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web &amp; Databases</button>
+          <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI &amp; LLMs</button>
+          <button type="button" class="filter-btn" data-filter="core" role="tab" aria-selected="false">Languages &amp; Cloud</button>
+          <button type="button" class="filter-btn" data-filter="soft" role="tab" aria-selected="false">Soft Skills</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Populated dynamically by js/main.js from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Featured Work</span>
+          <h2 class="section-title">Projects</h2>
+          <p class="section-subtitle">
+            Real-world full-stack and AI-powered applications built from concept to deployment.
+          </p>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Populated dynamically by js/main.js from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ACHIEVEMENTS SECTION ==================== -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Recognition</span>
+          <h2 class="section-title">Accomplishments &amp; Certifications</h2>
+          <p class="section-subtitle">
+            Milestones across competitive problem solving, hackathons, and industry certifications.
+          </p>
+        </div>
+
+        <div class="achievements-grid" id="achievements-grid">
+          <!-- Populated dynamically by js/main.js from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Let&rsquo;s Build Something Together</h2>
+          <p class="section-subtitle">
+            Have an opportunity, project idea, or question? Reach out directly or send a message below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="card contact-card">
+              <h3>Direct Contact</h3>
+              <ul class="contact-list">
+                <li>
+                  <span class="contact-label">Email</span>
+                  <div class="contact-value-row">
+                    <a href="mailto:saketaditya72@gmail.com">saketaditya72@gmail.com</a>
+                    <button type="button" class="copy-btn" id="copy-email-btn" data-copy="saketaditya72@gmail.com">
+                      Copy
+                    </button>
+                  </div>
+                </li>
+                <li>
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+919390334269">+91 9390334269</a>
+                </li>
+                <li>
+                  <span class="contact-label">GitHub</span>
+                  <a href="https://github.com/SakethAdithya" target="_blank" rel="noopener noreferrer">
+                    github.com/SakethAdithya
+                  </a>
+                </li>
+                <li>
+                  <span class="contact-label">LinkedIn</span>
+                  <a href="https://www.linkedin.com/search/results/all/?keywords=saketh%20adithya" target="_blank" rel="noopener noreferrer">
+                    saketh adithya
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <form class="card contact-form reveal" id="contact-form" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form-group">
+              <label for="sender-name">Your Name</label>
+              <input type="text" id="sender-name" name="name" placeholder="Jane Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="sender-email">Your Email</label>
+              <input type="email" id="sender-email" name="email" placeholder="jane@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Tell me about your project or opportunity..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> Raj Saketh Adithya Rao. Built with clean HTML, CSS &amp; JS.</p>
+      <a href="#home" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
